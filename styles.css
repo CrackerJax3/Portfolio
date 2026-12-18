@@ -17,7 +17,7 @@
     --shadow: rgba(0, 0, 0, 0.5);
 }
 
-/* Home page themes. Swap theme-cream for theme-black on <body> in index.html to switch. */
+/* Home page theme: calm cream background below the boat-mast photo. */
 body.home.theme-cream {
     --bg-primary: #f4eee3;
     --bg-secondary: #ece4d6;
@@ -31,20 +31,6 @@ body.home.theme-cream {
     --glass: #fbf8f2;
     --card-line: #e3dac9;
     --shadow: rgba(70, 50, 20, 0.18);
-}
-
-body.home.theme-black {
-    --bg-primary: #0b0b0b;
-    --bg-secondary: #161616;
-    --bg-card: #1c1c1c;
-    --text-primary: #f0f0f0;
-    --text-secondary: #9a9a9a;
-    --border: #242424;
-    --border-light: #333333;
-    --on-bg: #ffffff;
-    --glass: #161616;
-    --card-line: rgba(255, 255, 255, 0.07);
-    --shadow: rgba(0, 0, 0, 0.6);
 }
 
 * {
